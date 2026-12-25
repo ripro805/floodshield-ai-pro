@@ -87,3 +87,5 @@ xgboost==2.0.3
 huggingface_hub>=0.20.0,<2.0.0
 earthengine-api
 geemap
+structlog>=24.1.0
+rapidfuzz>=3.0.0
