@@ -28,6 +28,7 @@ const NAV_ITEMS: NavItem[] = [
     label: 'Citizen Reports',
     key: 'citizenReports',
     icon: AlertCircle,
+    allowedRoles: ['citizen'],
   },
   {
     href: '/dashboard/hospital',
@@ -69,6 +70,7 @@ const NAV_ITEMS: NavItem[] = [
     label: 'Automation Jobs',
     key: 'automationJobs',
     icon: Cpu,
+    allowedRoles: ['admin'],
   },
   {
     href: '/dashboard/admin',

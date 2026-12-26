@@ -7,6 +7,7 @@ import {
   AlertTriangle, Check, Layers
 } from 'lucide-react';
 import { useAuth } from '@/lib/auth';
+import AuthGuard from '@/components/layout/AuthGuard';
 import {
   listAdminJobs, triggerAdminJobRun, listAdminAuditLogs,
   AutomationJobItem, AuditEventItem, getAutomationStatus, AutomationStatus
@@ -65,6 +66,7 @@ export default function AutomationAdminPage() {
   }
 
   return (
+    <AuthGuard allowedRoles={['admin']}>
     <div className="max-w-7xl mx-auto space-y-6">
       {/* Banner */}
       <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 p-6 rounded-2xl border border-white/10 bg-slate-900/60 backdrop-blur-xl">
@@ -349,5 +351,6 @@ export default function AutomationAdminPage() {
         </div>
       )}
     </div>
+    </AuthGuard>
   );
 }
