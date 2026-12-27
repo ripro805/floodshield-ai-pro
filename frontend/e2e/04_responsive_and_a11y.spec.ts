@@ -28,7 +28,7 @@ test.describe('E2E Responsive Layout & Accessibility Audits', () => {
     expect(hasHorizontalOverflow).toBe(false);
 
     // Verify core content is visible
-    const docTitle = page.locator('text=FloodShield AI Pro').first();
+    const docTitle = page.locator('text=FloodShieldAI Pro').first();
     await expect(docTitle).toBeVisible();
   });
 

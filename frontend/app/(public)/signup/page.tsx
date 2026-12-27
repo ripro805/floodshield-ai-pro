@@ -141,7 +141,7 @@ export default function SignupPage() {
             </div>
             <div>
               <span className="font-black text-xl text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                FloodShield<span className="text-blue-400"> AI</span> Pro
+                FloodShield<span className="text-blue-400">AI</span> Pro
               </span>
               <p className="text-white/40 text-xs">Create your authorized account</p>
             </div>

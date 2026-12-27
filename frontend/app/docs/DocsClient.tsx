@@ -115,7 +115,7 @@ export default function DocsClient() {
       email: newMember.email.trim(),
       phone: newMember.phone.trim() || undefined,
       badge: newMember.badge.trim() || 'Team Core',
-      bio: newMember.bio.trim() || 'Core contributor to FloodShield AI Pro.',
+      bio: newMember.bio.trim() || 'Core contributor to FloodShieldAI Pro.',
       image: newMember.image.trim() || undefined,
     };
     const updated = [...team, member];
@@ -255,7 +255,7 @@ export default function DocsClient() {
   };
 
   const handleDownloadMarkdown = () => {
-    const mdContent = `# FloodShield AI Pro — Comprehensive Pitch Deck & Technical Whitepaper
+    const mdContent = `# FloodShieldAI Pro — Comprehensive Pitch Deck & Technical Whitepaper
 Generated: ${new Date().toLocaleString()}
 URL: https://floodshield-ai-pro.vercel.app/docs
 Tagline: From Satellite to Survival: Autonomous Multi-Hazard Early-Warning, Satellite Radar Intelligence and Cross-Agency Outbreak Response System for Bangladesh.
@@ -277,8 +277,8 @@ Critical Gap: No accessible, explainable, and localized system exists that links
 
 ---
 
-## 2. The Solution: FloodShield AI Pro
-FloodShield AI Pro is an enterprise-grade disaster management and public health intelligence platform designed for all 64 districts of Bangladesh. It unites cloud-penetrating Sentinel-1 SAR satellite radar imagery, an ensemble of 6 custom Machine Learning & LSTM deep learning models, and strict Role-Based Access Control (RBAC) across 6 specialized stakeholder portals.
+## 2. The Solution: FloodShieldAI Pro
+FloodShieldAI Pro is an enterprise-grade disaster management and public health intelligence platform designed for all 64 districts of Bangladesh. It unites cloud-penetrating Sentinel-1 SAR satellite radar imagery, an ensemble of 6 custom Machine Learning & LSTM deep learning models, and strict Role-Based Access Control (RBAC) across 6 specialized stakeholder portals.
 
 FloodShield predicts both flood inundation and clinical disease surges 7 to 14 days in advance, transforming reactive relief into proactive, life-saving intervention.
 
@@ -447,7 +447,7 @@ ${team.map(m => `- **${m.name}** — ${m.role} (${m.email}${m.phone ? `, Phone: 
             </div>
             <div className="leading-none">
               <span className="font-bold text-white text-base tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                FloodShield<span className="text-cyan-400"> AI</span> Pro
+                FloodShield<span className="text-cyan-400">AI</span> Pro
               </span>
               <span className="ml-2 text-[10px] font-mono uppercase px-2 py-0.5 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">
                 /docs
@@ -636,7 +636,7 @@ ${team.map(m => `- **${m.name}** — ${m.role} (${m.email}${m.phone ? `, Phone: 
                 Live Pitch Deck & Technical Whitepaper
               </div>
               <h1 className="text-4xl lg:text-5xl font-black text-white tracking-tight" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-                FloodShield AI Pro
+                FloodShieldAI Pro
               </h1>
               <p className="text-lg text-white/70 max-w-2xl leading-relaxed">
                 Autonomous Multi-Hazard Early-Warning, Satellite Radar Intelligence & Cross-Agency Outbreak Response System for Bangladesh.
@@ -956,7 +956,7 @@ ${team.map(m => `- **${m.name}** — ${m.role} (${m.email}${m.phone ? `, Phone: 
                     <thead className="bg-white/05 text-white/50 uppercase font-mono">
                       <tr>
                         <th className="p-3">Capability</th>
-                        <th className="p-3 text-cyan-300 font-bold">FloodShield AI Pro</th>
+                        <th className="p-3 text-cyan-300 font-bold">FloodShieldAI Pro</th>
                         <th className="p-3">BWDB (Water Board)</th>
                         <th className="p-3">BMD (Weather Dept)</th>
                         <th className="p-3">Traditional NGOs</th>
@@ -1664,7 +1664,7 @@ ${team.map(m => `- **${m.name}** — ${m.role} (${m.email}${m.phone ? `, Phone: 
                         </span>
                       </div>
                       <p className="text-xs text-white/70 leading-relaxed">
-                        In FloodShield AI Pro, <strong className="text-purple-300">Government</strong> and <strong className="text-cyan-300">Super Admin</strong> operate under a shared executive disaster authority model with strict operational vs. infrastructure segregation.
+                        In FloodShieldAI Pro, <strong className="text-purple-300">Government</strong> and <strong className="text-cyan-300">Super Admin</strong> operate under a shared executive disaster authority model with strict operational vs. infrastructure segregation.
                       </p>
                     </div>
                   </div>

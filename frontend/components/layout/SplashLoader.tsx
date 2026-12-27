@@ -193,16 +193,13 @@ export default function SplashLoader() {
               className="text-3xl md:text-4xl font-black tracking-tight text-white"
               style={{ fontFamily: 'Space Grotesk, sans-serif' }}
             >
-              FloodShield{' '}
-              <span
+              FloodShield<span
                 style={{
                   background: 'linear-gradient(135deg, #38BDF8 0%, #2DD4BF 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                 }}
-              >
-                AI Pro
-              </span>
+              >AI Pro</span>
             </h1>
             <p className="text-white/50 text-xs md:text-sm mt-1.5 tracking-wider uppercase font-medium">
               National Flood & Epidemic Early Warning Decision System

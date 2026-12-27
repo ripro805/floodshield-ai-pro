@@ -74,7 +74,7 @@ export default function LandingPage() {
             />
           </div>
           <span className="font-black text-lg tracking-tight text-white" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            FloodShield<span className="text-cyan-400"> AI</span> Pro
+            FloodShield<span className="text-cyan-400">AI</span> Pro
           </span>
         </Link>
         <div className="flex items-center gap-3">
@@ -134,7 +134,7 @@ export default function LandingPage() {
           </h1>
 
           <p className="text-lg text-white/60 leading-relaxed mb-8 max-w-lg">
-            FloodShield AI gives government agencies, hospitals, and NGOs a
+            FloodShieldAI Pro gives government agencies, hospitals, and NGOs a
             7–14 day head start on flood and disease outbreaks across all 64
             districts of Bangladesh.
           </p>

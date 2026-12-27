@@ -172,7 +172,7 @@ export default function ChatbotWidget() {
     {
       role: 'assistant',
       content:
-        "Hi! I'm the FloodShield AI Assistant. I can help with flood safety, disease prevention, hospital resources, and more. You can type or use voice commands in any language (বাংলা, English, বাংলিশ, हिन्दी)!",
+        "Hi! I'm the FloodShieldAI Pro Assistant. I can help with flood safety, disease prevention, hospital resources, and more. You can type or use voice commands in any language (বাংলা, English, বাংলিশ, हिन्दी)!",
       ts: Date.now(),
     },
   ]);
@@ -630,7 +630,7 @@ export default function ChatbotWidget() {
                   <div>
                     <div className="flex items-center gap-1.5">
                       <h3 className="text-white font-bold text-base leading-none">
-                        FloodShield AI
+                        FloodShieldAI Pro
                       </h3>
                       <Sparkles size={13} className="text-amber-300" />
                     </div>

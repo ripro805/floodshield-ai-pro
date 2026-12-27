@@ -5,7 +5,7 @@ import './globals.css';
 import 'leaflet/dist/leaflet.css';
 
 export const metadata: Metadata = {
-  title: 'FloodShield AI — Flood & Disease Early Warning Platform',
+  title: 'FloodShieldAI Pro — Flood & Disease Early Warning Platform',
   description:
     'AI-powered flood and disease outbreak early warning platform for Bangladesh. Predicts floods and post-flood disease outbreaks 7–14 days in advance using 6 trained ML models and real Sentinel-1 satellite data.',
   icons: {
@@ -21,9 +21,9 @@ export const metadata: Metadata = {
     'machine learning',
     'disaster management',
   ],
-  authors: [{ name: 'FloodShield AI Team' }],
+  authors: [{ name: 'FloodShieldAI Pro Team' }],
   openGraph: {
-    title: 'FloodShield AI Pro',
+    title: 'FloodShieldAI Pro',
     description:
       'Life-saving AI for flood and disease early warning in Bangladesh',
     type: 'website',

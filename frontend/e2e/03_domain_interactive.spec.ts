@@ -29,7 +29,7 @@ test.describe('E2E Domain Interactive Workflows', () => {
     await page.waitForLoadState('domcontentloaded');
 
     // Verify main pitch deck headline is rendered
-    const title = page.locator('text=FloodShield AI Pro').first();
+    const title = page.locator('text=FloodShieldAI Pro').first();
     await expect(title).toBeVisible();
 
     // Verify YC Pitch Deck section navigation exists

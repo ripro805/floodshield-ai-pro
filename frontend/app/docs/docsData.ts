@@ -53,7 +53,7 @@ export const DEFAULT_PITCH_CONTENT: PitchDeckContent = {
   problemSubheading: 'In Bangladesh’s low-lying delta, floods arrive every monsoon season. Disease outbreaks follow the same floods almost as reliably.',
   problemBody: 'Floodwater contaminates drinking water sources, damaged sanitation spreads pathogens, families crowd into shelters, and standing water breeds mosquitoes. The result is Cholera, Acute Watery Diarrhoea, Typhoid, Hepatitis A/E, skin infections, and Dengue. The response is stubbornly reactive.',
   solutionHeading: 'From Satellite to Survival: Autonomous Multi-Hazard Early-Warning',
-  solutionSubheading: 'FloodShield AI Pro is an enterprise-grade disaster management and public health intelligence platform designed for all 64 districts of Bangladesh.',
+  solutionSubheading: 'FloodShieldAI Pro is an enterprise-grade disaster management and public health intelligence platform designed for all 64 districts of Bangladesh.',
   solutionBody: 'It unites cloud-penetrating Sentinel-1 SAR satellite radar imagery, an ensemble of 6 custom Machine Learning & LSTM deep learning models, strict Role-Based Access Control across 6 specialized stakeholder portals, and an autonomous Dual-Engine Hybrid Automation platform (n8n Cloud + Native Failover Engine) guaranteeing 100% operational uptime with zero single points of failure.',
   tam: '$12.8B',
   sam: '$1.4B',
@@ -228,7 +228,7 @@ export const INITIAL_TEAM: TeamMember[] = [
     phone: '01779298915',
     badge: 'Presentation and Communication Lead',
     image: '/images/team/akifa.jpg',
-    bio: 'Leading project presentation, stakeholder communication, and clear documentation of FloodShield AI Pro’s mission, capabilities, and impact.',
+    bio: 'Leading project presentation, stakeholder communication, and clear documentation of FloodShieldAI Pro’s mission, capabilities, and impact.',
   },
 ];
 

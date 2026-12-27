@@ -51,10 +51,7 @@ export default function Navbar() {
         </div>
         <div className="leading-none">
           <span className="font-bold text-white tracking-tight text-sm" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            {t('floodShield')}
-          </span>
-          <span className="text-blue-400 font-bold text-sm" style={{ fontFamily: 'Space Grotesk, sans-serif' }}>
-            {' '}AI
+            FloodShield<span className="text-cyan-400">AI</span> Pro
           </span>
         </div>
       </Link>
